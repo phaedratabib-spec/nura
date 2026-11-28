@@ -1,0 +1,3 @@
+[build]
+  command = "cat nura-part-* > s.zip && mkdir -p dist && unzip -o -q s.zip -d dist"
+  publish = "dist"
